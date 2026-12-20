@@ -1,5 +1,7 @@
 import portrait from '@/Picture/Fekade20Agwar.webp';
-import amharicBookCover from '@/Picture/images.jpg';
+import amharicFront from '@/Picture/amharic-front.jpg';
+import amharicSpine from '@/Picture/amharic-spine.jpg';
+import amharicBack from '@/Picture/amharic-back.jpg';
 import englishBookCover from '@/Picture/61ET-To7GEL._AC_UF1000,1000_QL80_.jpg';
 import healingValvesCoverImg from '@/Picture/healing-valves-cover.jpg';
 
@@ -87,6 +89,8 @@ export interface ProfileBook {
   description: string;
   year: string;
   coverImage?: string;
+  spineImage?: string;
+  backImage?: string;
   coverAlt?: string;
   coverWidth?: number;
   coverHeight?: number;
@@ -96,9 +100,11 @@ export const books: ProfileBook[] = [
     title: 'የልብ ጠጋኙ ማስታወሻ',
     description: 'Memoir in Amharic',
     year: '2021',
-    coverImage: amharicBookCover,
-    coverAlt: 'Front and back cover of የልብ ጠጋኙ ማስታወሻ by Dr. Fekede Agwar Debel',
-    coverWidth: 530,
+    coverImage: amharicFront,
+    spineImage: amharicSpine,
+    backImage: amharicBack,
+    coverAlt: 'Front cover of የልብ ጠጋኙ ማስታወሻ by Dr. Fekede Agwar Debel',
+    coverWidth: 257,
     coverHeight: 377,
   },
   {
