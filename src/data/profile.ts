@@ -124,6 +124,7 @@ export interface ProfilePublication {
   authors?: string;
   doi?: string;
   url?: string;
+  pubmedUrl?: string;
 }
 export const publications: ProfilePublication[] = [
   {
@@ -154,6 +155,14 @@ export const publications: ProfilePublication[] = [
     title: 'Left ventricular aneurysm case study',
     journal: 'Annals of Thoracic Surgery',
     year: '2022',
+  },
+  {
+    title: 'Analysis of the First 1000 Operations Performed by a Local Surgical Cardiac Team in Ethiopia: Challenges Faced and Lessons Learned.',
+    journal: 'Annals of Thoracic Surgery',
+    year: '2026',
+    doi: '10.1016/j.athoracsur.2026.03.072',
+    url: 'https://doi.org/10.1016/j.athoracsur.2026.03.072',
+    pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/41997521/',
   },
 ];
 export const affiliations = [
