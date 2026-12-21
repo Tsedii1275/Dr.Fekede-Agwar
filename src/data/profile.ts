@@ -152,11 +152,6 @@ export const publications: ProfilePublication[] = [
     url: 'https://doi.org/10.1016/j.jtcvs.2020.02.139',
   },
   {
-    title: 'Left ventricular aneurysm case study',
-    journal: 'Annals of Thoracic Surgery',
-    year: '2022',
-  },
-  {
     title: 'Analysis of the First 1000 Operations Performed by a Local Surgical Cardiac Team in Ethiopia: Challenges Faced and Lessons Learned.',
     journal: 'Annals of Thoracic Surgery',
     year: '2026',
